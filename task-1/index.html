@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        input{
+            display: block;
+            margin-bottom: 10px;
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+        li{
+            list-style: none;
+            display: inline-block;
+        }
+
+        ul{
+
+            padding: 5px;
+            background-color: lightgray;
+            margin: 5px;
+
+            text-align: center;
+        }
+
+
+    </style>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+   <div class="taskOne">
+    <button onclick="taskOne()">task One</button>
+
+   </div> 
+
+
+
+
+   <div class="taskTwo">
+<form action="./my-data.html" method="get">
+<input type="text" name="data" placeholder="Enter some data">
+<input type="email" name="email" placeholder="Enter your email">
+
+
+<button type="submit" onclick="handleSubmit()">Submit</button>
+</form>
+</div>  
+
+<div class="taskthree">
+
+<input type="number" id="numberInput" placeholder="Enter a number">
+
+
+</div>
+
+
+
+
+
+
+<div class="newForm">
+
+<form action="./my-data.html" method="get">
+    <caption>task 5</caption>
+    <div id="fullNameError" style="color: red; display: none;">Invalid full name</div>
+    <input required type="text" placeholder="Enter your Name: " id="fullName" name="data">
+    <input required type="email" placeholder="email" id="email" name="email">
+    <select    required name="city" id="city">
+        <option value="new-york">New York</option>
+        <option value="los-angeles">Los Angeles</option>
+        <option value="chicago">Chicago</option>
+    </select>
+    <input required type="password" placeholder="password" id="password">
+    <input required="password" placeholder="confirmPassword" id="confirmPassword">
+    <input required type="checkbox" placeholder="I accept the terms and conditions">
+
+    <input type="submit" value="Submit" id="submitBtn" >
+
+    <img id="previewImage" src="" width="100" height="100" alt="">
+
+
+
+    <div class="my-star">
+        <ul id="myUl">
+            <li id="st"><i class="fas fa-star fa-fw"></i></li>
+            <li id="st"><i class="fas fa-star fa-fw"></i></li>
+            <li id="st"><i class="fas fa-star fa-fw"></i></li>
+            <li id="st"><i class="fas fa-star fa-fw"></i></li>
+            <li id="st"><i class="fas fa-star fa-fw"></i></li>
+        </ul>
+
+
+
+
+    </div>
+
+
+</form>
+
+
+
+
+
+</div>
+
+
+
+
+
+<script src="js.js"></script>
+</body>
+</html>
